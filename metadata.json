@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Studio Pro",
+  "description": "One-click professional photo and album enhancer that upgrades resolution, balances lighting, and restores true-to-life color with local gallery and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
